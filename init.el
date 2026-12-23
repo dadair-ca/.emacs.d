@@ -124,7 +124,7 @@
    ("C-c C-d C-k" . denote-dired-rename-marked-files-with-keywords)
    ("C-c C-d C-f" . denote-dired-rename-marked-files-using-front-matter))
   :config
-  (setq denote-directory (expand-file-name "~/git/denote"))
+  (setq denote-directory (expand-file-name "~/git/notes"))
   (setq denote-file-type 'org)
   (setq denote-known-keywords '("emacs"))
   (setq denote-infer-keywords t)
